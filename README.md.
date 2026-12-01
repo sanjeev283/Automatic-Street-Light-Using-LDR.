@@ -1,0 +1,36 @@
+# Automatic Street Light Using LDR Sensor
+## 1. Project Description
+This project is an automatic street light
+system using Arduino Uno and an LDR sensor.
+It detects the surrounding light intensity
+and controls an LED automatically.
+## 2. Components Used
+- Arduino Uno
+- LDR Sensor
+- LED
+- 220 Ohm Resistor
+- Connecting Wires
+## 3. Software Used
+- Wokwi Simulator
+- Arduino Programming
+## 4. Working Principle
+The LDR sensor reads the light intensity.
+When the environment is dark, the LED
+turns ON.
+When the environment is bright, the LED
+turns OFF.
+## 5. Sensor Reading Interval
+The sensor is read every 500 milliseconds.
+## 6. Expected Output
+Dark Environment - LED ON
+Bright Environment - LED OFF
+## 7. Circuit Diagram
+See wiring_diagram.png in this repository.
+## 8. How to Run
+1. Open the circuit in Wokwi.
+2. Start the simulation.
+3. Change the LDR light level.
+4. Observe the LED response.
+## 9. Conclusion
+This project demonstrates basic sensor
+interfacing and output control using Arduino.
